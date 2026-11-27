@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-CallbackShield, powered by Ingenious AI, provides a defense against voice‑clone payment fraud by requiring a callback verification step for critical financial changes. The platform offers a free tier allowing organizations to create verification cases via its API, integrating seamlessly with existing workflows to protect against BEC attacks. It includes a vendor registry and usage monitoring, with API key or bearer token authentication.
+CallbackShield, powered by Ingenious AI, offers a robust defense against voice‑clone and business‑email‑compromise (BEC) payment fraud. By requiring a callback verification step that includes a rotating code phrase known only to staff, the service ensures that critical financial changes are authenticated through a real‑world phone interaction. Organizations can use the free tier to create verification cases via the API, integrate the workflow into existing systems, and benefit from a vendor registry and usage monitoring. Authentication is handled via API keys or Bearer tokens, and the platform provides comprehensive documentation and support for developers.
 
 **Areas:** Company · Finance · Fraud Prevention · API · Payments
 
@@ -118,16 +118,16 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 37.6** — thin · rubric 0.27.0 · scored 2026-11-17
+**Kin Score 34.2** — thin · rubric 0.28.0 · scored 2026-11-27
 
 | Facet | Score |
 |---|---|
-| Discoverability | 66.1 |
+| Discoverability | 76.8 |
 | Contract quality | 0.0 |
 | Contract governance | 65.5 |
-| Operational transparency | 10.5 |
+| Operational transparency | 9.5 |
 | Developer ergonomics | 33.3 |
-| Access clarity | 73.2 |
+| Access clarity | 51.5 |
 
 **Agent readiness 12.8** — agent-aware
 
